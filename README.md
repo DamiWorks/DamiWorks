@@ -3,7 +3,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 Beginner Level
 ----------------------
-I'm currently studying Vue/Axios/Laravel/Tailwind/Capacitor Stack for Web/Mobile App
+I'm currently studying Supabase Expo and Tailwind Stack for Web/Mobile App
 .
 
 I choose to improve my server-side logic and database management.
